@@ -213,13 +213,13 @@ class ConsciousCards {
   displayIllustration(concept, container) {
     // List of all available illustration images
     const imageFiles = [
-      'Joyful.png',
-      '1.png',
-      'Untitled-1.png',
-      'Untitled-2.png',
-      'Untitled-3.png',
-      'Untitled-4.png',
-      'Untitled-5.png'
+      'Joyful.webp',
+      '1.webp',
+      'Untitled-1.webp',
+      'Untitled-2.webp',
+      'Untitled-3.webp',
+      'Untitled-4.webp',
+      'Untitled-5.webp'
     ];
     
     // Use the concept to determine which image to show (consistent for the same concept)

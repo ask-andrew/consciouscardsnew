@@ -12,3 +12,6 @@ build/
 
 # Netlify
 .netlify/
+
+# Site data files required at runtime
+!conscious_cards_expanded2.json
